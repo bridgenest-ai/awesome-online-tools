@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Estimate basal metabolic rate and total daily energy expenditure from age, sex, height, weight, and activity level. Free with no signup.",
+    "featured": false,
+    "name": "NutriCounter Calorie Calculator (BMR/TDEE)",
+    "pricing": "Free",
+    "url": "https://nutricounter.net/tools/bmr-tdee"
   }
 ]
