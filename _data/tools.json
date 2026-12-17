@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Find bedtimes and wake times based on 90-minute sleep cycles to plan a full night of rest. Free, instant, no signup.",
+    "featured": false,
+    "name": "NutriCounter Sleep Calculator",
+    "pricing": "Free",
+    "url": "https://nutricounter.net/tools/sleep"
   }
 ]
