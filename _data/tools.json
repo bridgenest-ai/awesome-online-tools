@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate body mass index from height and weight and see the corresponding healthy weight range. Free, instant, and no signup required.",
+    "featured": false,
+    "name": "NutriCounter BMI Calculator",
+    "pricing": "Free",
+    "url": "https://nutricounter.net/tools/bmi"
   }
 ]
