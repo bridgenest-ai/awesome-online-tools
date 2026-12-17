@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Estimate daily water needs from body weight and activity, set a hydration goal, and log intake in milliliters. Free, no signup.",
+    "featured": false,
+    "name": "NutriCounter Water Intake Calculator",
+    "pricing": "Free",
+    "url": "https://nutricounter.net/tools/water"
   }
 ]
