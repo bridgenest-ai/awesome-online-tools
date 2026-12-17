@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Look up calories, protein, carbohydrates, and fat per 100 grams for thousands of foods. Free to use, no signup required.",
+    "featured": false,
+    "name": "NutriCounter Nutrition Calculator",
+    "pricing": "Free",
+    "url": "https://nutricounter.net/tools/nutrition"
   }
 ]
